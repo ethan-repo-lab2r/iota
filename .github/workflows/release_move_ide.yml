@@ -115,7 +115,7 @@ jobs:
           ref: ${{ github.event.inputs.iota_repo_ref || github.ref }}
 
       - name: Download move-analyzer binaries
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           merge-multiple: true
           path: "external-crates/move/crates/move-analyzer/editors/code/move-analyzer-binaries"
