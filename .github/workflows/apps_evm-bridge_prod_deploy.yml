@@ -16,7 +16,7 @@ jobs:
       deployments: write
     runs-on: [self-hosted-x64]
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
       - uses: pnpm/action-setup@fe02b34f77f8bc703788d5817da081398fad5dd2 # pin@v4.0.0
 
       - name: Install Nodejs
